@@ -1,0 +1,83 @@
+# ==============================================================================
+# Strict .gitignore for polars-numa-benchmark
+# ==============================================================================
+
+# --- Datasets & raw benchmark outputs ---
+*.parquet
+*.csv
+*.tsv
+*.arrow
+*.ipc
+*.feather
+*.h5
+*.hdf5
+results/
+output/
+data/
+datasets/
+
+# --- Logs, traces, perf artifacts & recordings ---
+*.log
+*.out
+*.err
+*.cast
+perf.data
+perf.data.old
+stat.log
+flamegraph_*.svg
+
+# --- Compiled binaries (STREAM, C objects) ---
+/stream
+src/stream/stream
+*.o
+*.so
+*.a
+*.exe
+
+# --- Python caches & virtual environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+.venv*/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Draft PDFs, office docs & personal/internal files ---
+*.pdf
+!report/polars_numa_paper.pdf
+!report/polars_numa_presentation.pdf
+*.docx
+*.odt
+*.pptx
+*.xlsx
+*.mp3
+*.wav
+*.mp4
+*.zip
+*.tar.gz
+*.tar.xz
+*.7z
+carnet-de-bord*
+*vpn*
+*mfa*
+*secret*
+.env
+.env.*
+
+# --- OS & IDE artifacts ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
